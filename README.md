@@ -3,9 +3,7 @@
 
 <!-- Texto digitando -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7F00FF&center=true&vCenter=true&width=500&lines=Modder+de+The+Sims+3+%F0%9F%8E%AE;Criador+do+TS3+Turbo+Engine+%E2%9A%A1;Python+%2B+C+%2B+muito+caf%C3%A9+%E2%98%95" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7F00FF&center=true&vCenter=true&width=500&lines=Modder+de+The+Sims+3+%F0%9F%8E%AE;Criador+do+TS3+Turbo+Engine+%E2%9A%A1;Python+%2B+C+%2B+muito+caf%C3%A9+%E2%98%95" alt="Typing SVG" />
 </p>
 
 <!-- Contador de visitas -->
